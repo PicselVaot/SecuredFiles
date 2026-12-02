@@ -123,6 +123,11 @@ py -m SecuredFiles [options] <read | lock | unlock> <filepath>
 * `-h`, `--help` : Display help message and exit.
 * `-v`, `--version` : Display the version and exit.
 
+# History
+
+SecuredFiles replaces the archived [Win32Security](https://github.com/PicselVaot/Win32Security), which relied on the
+Windows API. SecuredFiles uses Fernet encryption (`cryptography`) and works on every platform.
+
 # Contributors
 
 ### Library created by
