@@ -2,10 +2,10 @@
 
 # SecuredFiles
 
-[![LassaInora - SecuredFiles](https://img.shields.io/static/v1?label=LassaInora&message=SecuredFiles&color=yellow&logo=github)](https://github.com/LassaInora/Tyradex "Go to GitHub repo")
-[![GitHub tag](https://img.shields.io/github/tag/LassaInora/SecuredFiles?include_prereleases=&sort=semver&color=orange)](https://github.com/LassaInora/SecuredFiles/releases/)
-[![stars - SecuredFiles](https://img.shields.io/github/stars/LassaInora/SecuredFiles?style=social)](https://github.com/LassaInora/SecuredFiles)
-[![forks - SecuredFiles](https://img.shields.io/github/forks/LassaInora/SecuredFiles?style=social)](https://github.com/LassaInora/SecuredFiles)
+[![PicselVaot - SecuredFiles](https://img.shields.io/static/v1?label=PicselVaot&message=SecuredFiles&color=yellow&logo=github)](https://github.com/PicselVaot/SecuredFiles "Go to GitHub repo")
+[![GitHub tag](https://img.shields.io/github/tag/PicselVaot/SecuredFiles?include_prereleases=&sort=semver&color=orange)](https://github.com/PicselVaot/SecuredFiles/releases/)
+[![stars - SecuredFiles](https://img.shields.io/github/stars/PicselVaot/SecuredFiles?style=social)](https://github.com/PicselVaot/SecuredFiles)
+[![forks - SecuredFiles](https://img.shields.io/github/forks/PicselVaot/SecuredFiles?style=social)](https://github.com/PicselVaot/SecuredFiles)
 
 [![PyPI version](https://badge.fury.io/py/SecuredFiles.svg)](https://badge.fury.io/py/SecuredFiles)
 [![Supported Versions](https://img.shields.io/pypi/pyversions/SecuredFiles.svg)](https://pypi.org/project/SecuredFiles)
@@ -132,7 +132,7 @@ Windows API. SecuredFiles uses Fernet encryption (`cryptography`) and works on e
 
 ### Library created by
 
-* [LassaInora](https://github.com/LassaInora)
+* [PicselVaot](https://github.com/PicselVaot)
 
 # License
 
